@@ -115,10 +115,13 @@
         <div id="line2"></div>
         <span id="timer-text">Time taken to fetch results</span>
 
-        <div id="time-taken">
-            <label id="minutes">00</label>
-            <label id="colon">:</label>
-            <label id="seconds">00</label>
+        <div id="time-taken"
+             role="timer"
+             aria-live="polite"
+             aria-atomic="true">
+         <span id="minutes">00</span>
+         <span aria-hidden="true">:</span>
+         <span id="seconds">00</span>
         </div>
     </div>
 
